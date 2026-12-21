@@ -21,3 +21,7 @@ Experimento prático feito no Linux com apoio de IA (Codex e assistente de chat)
     </td>
   </tr>
 </table>
+
+
+https://github.com/user-attachments/assets/76934573-fe7f-4731-bb8c-7ed5c5407121
+
