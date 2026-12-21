@@ -14,6 +14,10 @@ Experimento prático feito no Linux com apoio de IA (Codex e assistente de chat)
    - Liberação da porta `8000/tcp` no **UFW** (`sudo ufw allow 8000/tcp`).
    - Testes de conectividade na rede `192.168.15.x` (PC em `192.168.15.7` via `enp2s0`), incluindo diagnóstico de visibilidade entre PC e celular na rede local/repetidor.
     
-![Pac-Bird 1](images/pac-bird1.png)
-![Pac-Bird 2](images/pac-bird2.png)
-![Pac-Bird 3](images/pac-bird3.png)
+<table>
+  <tr>
+    <td align="center"><img src="images/pac-bird1.png" width="240" alt="Tela inicial do Pac-Bird"></td>
+    <td align="center"><img src="images/pac-bird2.png" width="240" alt="Gameplay do Pac-Bird"></td>
+    <td align="center"><img src="images/pac-bird3.png" width="240" alt="Tela de Game Over do Pac-Bird"></td>
+  </tr>
+</table>
