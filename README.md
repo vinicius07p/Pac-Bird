@@ -16,8 +16,8 @@ Experimento prático feito no Linux com apoio de IA (Codex e assistente de chat)
     
 <table>
   <tr>
-    <td width="33%" align="center" valign="top"><img src="images/pac-bird1.png" width="260" alt="Tela inicial do Pac-Bird"></td>
-    <td width="33%" align="center" valign="top"><img src="images/pac-bird2.png" width="260" alt="Gameplay com pontuação no Pac-Bird"></td>
-    <td width="33%" align="center" valign="top"><img src="images/pac-bird3.png" width="260" alt="Tela de Game Over do Pac-Bird"></td>
+    <td colspan="3" align="center">
+      <a href="pac-bird-game.mp4">Assistir gameplay em vídeo (pac-bird-game.mp4)</a>
+    </td>
   </tr>
 </table>
