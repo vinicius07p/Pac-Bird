@@ -15,9 +15,9 @@ Experimento prático feito no Linux com apoio de IA (Codex e assistente de chat)
    - Testes de conectividade na rede `192.168.15.x` (PC em `192.168.15.7` via `enp2s0`), incluindo diagnóstico de visibilidade entre PC e celular na rede local/repetidor.
     
 <table>
-  <tr>
+   <tr>
     <td colspan="3" align="center">
-      <a href="pac-bird-game.mp4">Assistir gameplay em vídeo (pac-bird-game.mp4)</a>
+      <a href="video/pac-bird-game.mp4">Assistir gameplay em vídeo (video/pac-bird-game.mp4)</a>
     </td>
   </tr>
 </table>
