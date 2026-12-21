@@ -13,15 +13,7 @@ Experimento prático feito no Linux com apoio de IA (Codex e assistente de chat)
 3. **Rede, firewall e testes de acesso:**
    - Liberação da porta `8000/tcp` no **UFW** (`sudo ufw allow 8000/tcp`).
    - Testes de conectividade na rede `192.168.15.x` (PC em `192.168.15.7` via `enp2s0`), incluindo diagnóstico de visibilidade entre PC e celular na rede local/repetidor.
-
-## Estrutura do repositório
-
-```text
-├── README.md
-├── serve_pac_bird.py
-└── Pac-Bird/
-    └── index.html
     
-<img width="628" height="772" alt="image" src="https://github.com/user-attachments/assets/7e94c864-a895-4185-b07d-a331129666cc" />
-<img width="458" height="689" alt="image" src="https://github.com/user-attachments/assets/2b34f298-ef42-4a89-8a6a-ad7135c84ed6" />
-<img width="499" height="701" alt="image" src="https://github.com/user-attachments/assets/37717843-7bba-4ac1-932d-35e77668e4ec" />
+![Pac-Bird 1](images/pac-bird1.png)
+![Pac-Bird 2](images/pac-bird2.png)
+![Pac-Bird 3](images/pac-bird3.png)
